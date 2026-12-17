@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SPRINT — Biz haqimizda</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        body {
+            background-color: #f8f9fa;
+            color: #1a1a1a;
+            line-height: 1.6;
+        }
+        /* Navbar */
+        header {
+            background-color: #ffffff;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        nav {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .logo {
+            font-size: 24px;
+            font-weight: 900;
+            letter-spacing: 2px;
+            color: #111;
+            text-decoration: none;
+        }
+        .logo span {
+            color: #ff4500;
+        }
+        .nav-links {
+            list-style: none;
+            display: flex;
+            gap: 30px;
+            align-items: center;
+        }
+        .nav-links a {
+            text-decoration: none;
+            color: #333;
+            font-weight: 600;
+            transition: color 0.3s;
+        }
+        .nav-links a:hover, .nav-links a.active {
+            color: #ff4500;
+        }
+        .cart-badge {
+            background-color: #111;
+            color: #fff !important;
+            padding: 6px 14px;
+            border-radius: 20px;
+            font-size: 14px;
+            font-weight: bold;
+            text-decoration: none;
+            transition: background 0.3s;
+        }
+        .cart-badge:hover {
+            background-color: #ff4500;
+        }
+        /* Main Container */
+        .container {
+            max-width: 1000px;
+            margin: 50px auto;
+            padding: 0 20px;
+        }
+        .about-box {
+            background: white;
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            margin-bottom: 40px;
+        }
+        .about-box h1 {
+            font-size: 36px;
+            margin-bottom: 20px;
+            color: #111;
+        }
+        .about-box p {
+            color: #555;
+            font-size: 17px;
+            margin-bottom: 15px;
+        }
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+            margin-top: 30px;
+            text-align: center;
+        }
+        .stat-item {
+            background: #f4f4f4;
+            padding: 20px;
+            border-radius: 10px;
+        }
+        .stat-item h2 {
+            color: #ff4500;
+            font-size: 28px;
+        }
+        /* Contact Form */
+        .contact-form {
+            background: white;
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+        }
+        .contact-form h2 {
+            margin-bottom: 20px;
+            font-size: 28px;
+        }
+        .form-group {
+            margin-bottom: 20px;
+        }
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 600;
+        }
+        .form-group input, .form-group textarea {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            font-size: 16px;
+        }
+        .form-group input:focus, .form-group textarea:focus {
+            outline: none;
+            border-color: #ff4500;
+        }
+        .btn {
+            background-color: #ff4500;
+            color: white;
+            padding: 14px 30px;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+        .btn:hover {
+            background-color: #e03e00;
+        }
+        #success-msg {
+            display: none;
+            margin-top: 15px;
+            color: #28a745;
+            font-weight: bold;
+        }
+        /* Footer */
+        footer {
+            background-color: #111;
+            color: #888;
+            text-align: center;
+            padding: 30px 20px;
+            margin-top: 80px;
+        }
+        @media (max-width: 600px) {
+            .stats {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <nav>
+            <a href="index.html" class="logo">SPRINT<span>.</span></a>
+            <ul class="nav-links">
+                <li><a href="index.html">Asosiy</a></li>
+                <li><a href="shop.html">Do'kon</a></li>
+                <li><a href="about.html" class="active">Biz haqimizda</a></li>
+                <li><a href="cart.html" class="cart-badge">Savat: <span id="cart-count">0</span></a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="container">
+        <div class="about-box">
+            <h1>Biz haqimizda</h1>
+            <p><strong>SPRINT</strong> — bu sifat, qulaylik va zamonaviy uslubni qadrlaydiganlar uchun tashkil etilgan krossovkalar do'koni. Biz 2022-yildan buyon mijozlarimizga eng sara sport va kundalik poyabzallarni yetkazib berib kelmoqdamiz.</p>
+            <p>Bizning asosiy maqsadimiz — har bir xaridoringizga yugurish, sport zali va kundalik sayrlar uchun eng qulay oyoq kiyimni tanlashda yordam berishdir.</p>
+
+            <div class="stats">
+                <div class="stat-item">
+                    <h2>5,000+</h2>
+                    <p>Mamnun mijozlar</p>
+                </div>
+                <div class="stat-item">
+                    <h2>120+</h2>
+                    <p>Turli xil modellar</p>
+                </div>
+                <div class="stat-item">
+                    <h2>24/7</h2>
+                    <p>Yetkazib berish</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="contact-form">
+            <h2>Biz bilan bog'lanish</h2>
+            <form id="contactForm">
+                <div class="form-group">
+                    <label for="name">Ismingiz</label>
+                    <input type="text" id="name" placeholder="Ismingizni kiriting" required>
+                </div>
+                <div class="form-group">
+                    <label for="phone">Telefon raqamingiz</label>
+                    <input type="tel" id="phone" placeholder="+998 90 123 45 67" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">Xabaringiz</label>
+                    <textarea id="message" rows="4" placeholder="Qaysi model yoki o'lcham haqida so'ramoqchisiz?" required></textarea>
+                </div>
+                <button type="submit" class="btn">Xabarni yuborish</button>
+                <p id="success-msg">Rahmat! Xabaringiz qabul qilindi, tez orada siz bilan bog'lanamiz.</p>
+            </form>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 SPRINT Krossovka Do'koni. Manzil: Toshkent sh., Chilonzor tumani.</p>
+    </footer>
+
+    <script>
+        function updateCartDisplay() {
+            let count = localStorage.getItem('sprint_cart_count') || 0;
+            document.getElementById('cart-count').textContent = count;
+        }
+
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            document.getElementById('success-msg').style.display = 'block';
+            this.reset();
+        });
+
+        updateCartDisplay();
+    </script>
+</body>
+</html>
